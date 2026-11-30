@@ -68,13 +68,6 @@ DISCRETE_SCALE = [
     [0.75, LEVEL_COLOR["Severe"]], [1.00, LEVEL_COLOR["Severe"]],
 ]
 
-# Example inputs so the app can be demonstrated quickly. Values are illustrative.
-SCENARIOS = {
-    "Dry spell": {"warmup": [0, 0, 0, 0, 0, 0], "daily": [0, 0, 0.2, 0, 0, 0, 1.0]},
-    "Moderate rains": {"warmup": [1, 2, 3, 1, 0, 2], "daily": [2, 5, 12, 8, 3, 15, 6]},
-    "Heavy storm": {"warmup": [3, 5, 8, 4, 6, 9], "daily": [10, 25, 48, 62, 35, 20, 12]},
-}
-
 # st.plotly_chart takes `width="stretch"` in recent Streamlit, `use_container_width` in older ones.
 STRETCH = (
     {"width": "stretch"}
@@ -215,18 +208,15 @@ def load_climatology():
 # ----------------------------------------------------------------------------
 # Inputs -> model features
 # ----------------------------------------------------------------------------
-def scenario_table(name: str) -> pd.DataFrame:
-    s = SCENARIOS[name]
-    daily = pd.Series(s["warmup"] + s["daily"], dtype=float)
-    r3 = daily.rolling(3, min_periods=1).sum()
-    r7 = daily.rolling(7, min_periods=1).sum()
+def default_table() -> pd.DataFrame:
+    """Starting rows for the table: three days from today, ready to edit."""
     start = date.today()
     return pd.DataFrame({
-        "date": [start + timedelta(days=i) for i in range(7)],
-        "rain_mm": daily.iloc[6:].values,
-        "rain_3day_mm": r3.iloc[6:].values,
-        "rain_7day_mm": r7.iloc[6:].values,
-    }).round(1)
+        "date": [start + timedelta(days=i) for i in range(3)],
+        "rain_mm": [0.0] * 3,
+        "rain_3day_mm": [0.0] * 3,
+        "rain_7day_mm": [0.0] * 3,
+    })
 
 
 def autofill_totals(df: pd.DataFrame) -> pd.DataFrame:
@@ -411,7 +401,7 @@ model, feature_cols = load_model()
 clim = load_climatology()
 
 if "input_df" not in st.session_state:
-    st.session_state.input_df = scenario_table("Moderate rains")
+    st.session_state.input_df = default_table()
     st.session_state.editor_ver = 0
     st.session_state.sel_day = 0
 
@@ -434,14 +424,6 @@ with st.container(border=True):
             "Add the dates you want and the rainfall for each: that day, the last 3 days "
             "and the last 7 days (all in mm). Use the + row at the bottom to add dates."
         )
-        cols = st.columns(len(SCENARIOS) + 1)
-        for c, name in zip(cols, SCENARIOS):
-            if c.button(f"Load: {name}", key=f"sc_{name}"):
-                st.session_state.input_df = scenario_table(name)
-                st.session_state.editor_ver += 1
-                st.session_state.sel_day = 0
-                st.rerun()
-
         edited = st.data_editor(
             st.session_state.input_df,
             key=f"editor_{st.session_state.editor_ver}",
