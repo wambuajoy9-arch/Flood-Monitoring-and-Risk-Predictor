@@ -1,0 +1,511 @@
+day_in_cycle,date,ward,wardcode,constituency,intersects_river,dist_to_river_km,flood_probability,predicted_class,flood_class
+1,2026-11-09,Umoja II,1427,Embakasi West,False,1.21,0.042,0,Non-Flood
+1,2026-11-09,Nairobi West,1382,Langata,True,0.87,0.045,0,Non-Flood
+1,2026-11-09,Kwa Njenga,1407,Embakasi South,False,1.61,0.0414,0,Non-Flood
+1,2026-11-09,Kayole North,1416,Embakasi Central,True,0.23,0.0476,0,Non-Flood
+1,2026-11-09,Parklands/Highridge,1367,Westlands,True,0.12,0.0484,0,Non-Flood
+1,2026-11-09,Kileleshwa,1374,Dagoretti North,True,0.31,0.0471,0,Non-Flood
+1,2026-11-09,Komarock,1419,Embakasi Central,True,0.78,0.0452,0,Non-Flood
+1,2026-11-09,Korogocho,1405,Ruaraka,True,0.14,0.0482,0,Non-Flood
+1,2026-11-09,Githurai,1391,Roysambu,True,0.06,0.0484,0,Non-Flood
+1,2026-11-09,Kangemi,1369,Westlands,True,0.38,0.0468,0,Non-Flood
+1,2026-11-09,Nyayo Highrise,1385,Langata,True,0.06,0.0484,0,Non-Flood
+1,2026-11-09,Dandora Area Iii,1414,Embakasi North,True,0.37,0.0468,0,Non-Flood
+1,2026-11-09,Lower Savannah,1422,Embakasi East,True,0.45,0.0464,0,Non-Flood
+1,2026-11-09,Kahawa,1395,Roysambu,True,0.25,0.0475,0,Non-Flood
+1,2026-11-09,Kayole South,1418,Embakasi Central,True,0.41,0.0466,0,Non-Flood
+1,2026-11-09,Mountain View,1370,Westlands,True,0.46,0.0464,0,Non-Flood
+1,2026-11-09,Kilimani,1371,Dagoretti North,True,0.17,0.0481,0,Non-Flood
+1,2026-11-09,Lindi,1387,Kibra,True,0.17,0.0481,0,Non-Flood
+1,2026-11-09,Dandora Area Ii,1413,Embakasi North,True,0.47,0.0464,0,Non-Flood
+1,2026-11-09,Riruta,1378,Dagoretti South,True,0.32,0.0471,0,Non-Flood
+1,2026-11-09,Ngando,1377,Dagoretti South,True,0.3,0.0472,0,Non-Flood
+1,2026-11-09,Dandora Area I,1412,Embakasi North,True,0.24,0.0476,0,Non-Flood
+1,2026-11-09,Laini Saba,1386,Kibra,True,0.28,0.0473,0,Non-Flood
+1,2026-11-09,Ruai,1400,Kasarani,True,3.63,0.0418,0,Non-Flood
+1,2026-11-09,Woodley/Kenyatta Golf,1389,Kibra,True,0.36,0.0469,0,Non-Flood
+1,2026-11-09,Dandora Area Iv,1415,Embakasi North,True,0.39,0.0467,0,Non-Flood
+1,2026-11-09,Kasarani,1398,Kasarani,True,0.29,0.0473,0,Non-Flood
+1,2026-11-09,Karura,1368,Westlands,True,0.8,0.0451,0,Non-Flood
+1,2026-11-09,Utalii,1402,Ruaraka,True,0.43,0.0465,0,Non-Flood
+1,2026-11-09,Gatina,1373,Dagoretti North,True,0.58,0.0459,0,Non-Flood
+1,2026-11-09,Sarangombe,1390,Kibra,True,0.01,0.0484,0,Non-Flood
+1,2026-11-09,Makina,1388,Kibra,True,0.37,0.0468,0,Non-Flood
+1,2026-11-09,Ziwani/Kariokor,1441,Starehe,True,0.43,0.0465,0,Non-Flood
+1,2026-11-09,Landimawe,1443,Starehe,True,0.33,0.0471,0,Non-Flood
+1,2026-11-09,Uthiru/Ruthimitu,1379,Dagoretti South,True,0.08,0.0484,0,Non-Flood
+1,2026-11-09,Viwandani,1433,Makadara,True,0.78,0.0452,0,Non-Flood
+1,2026-11-09,Mutuini,1376,Dagoretti South,True,0.47,0.0464,0,Non-Flood
+1,2026-11-09,Mugumo-Ini,1383,Langata,True,0.24,0.0476,0,Non-Flood
+1,2026-11-09,Waithaka,1380,Dagoretti South,True,0.16,0.0481,0,Non-Flood
+1,2026-11-09,Babadogo,1401,Ruaraka,True,0.41,0.0466,0,Non-Flood
+1,2026-11-09,Kitisuru,1366,Westlands,True,0.75,0.0453,0,Non-Flood
+1,2026-11-09,Harambee,1432,Makadara,False,1.01,0.0424,0,Non-Flood
+1,2026-11-09,Mihango,1425,Embakasi East,True,0.69,0.0455,0,Non-Flood
+1,2026-11-09,Njiru,1399,Kasarani,True,0.28,0.0473,0,Non-Flood
+1,2026-11-09,Umoja I,1426,Embakasi West,True,0.55,0.046,0,Non-Flood
+1,2026-11-09,Kabiro,1375,Dagoretti North,True,0.34,0.047,0,Non-Flood
+1,2026-11-09,Karen,1381,Langata,True,1.97,0.043,0,Non-Flood
+1,2026-11-09,Ngara,1440,Starehe,True,0.53,0.0461,0,Non-Flood
+1,2026-11-09,Zimmerman,1393,Roysambu,True,0.11,0.0484,0,Non-Flood
+1,2026-11-09,Kahawa West,1392,Roysambu,False,1.31,0.0418,0,Non-Flood
+1,2026-11-09,Claycity,1396,Kasarani,True,0.32,0.0471,0,Non-Flood
+1,2026-11-09,Mwiki,1397,Kasarani,True,0.76,0.0452,0,Non-Flood
+1,2026-11-09,Nairobi South,1444,Starehe,True,0.51,0.0462,0,Non-Flood
+1,2026-11-09,Imara Daima,1406,Embakasi South,False,0.56,0.0438,0,Non-Flood
+1,2026-11-09,Utawala,1424,Embakasi East,True,0.93,0.0448,0,Non-Flood
+1,2026-11-09,Upper Savannah,1421,Embakasi East,True,0.63,0.0457,0,Non-Flood
+1,2026-11-09,South-C,1384,Langata,False,0.5,0.044,0,Non-Flood
+1,2026-11-09,Kwa Reuben,1408,Embakasi South,True,0.86,0.045,0,Non-Flood
+1,2026-11-09,Kware,1410,Embakasi South,True,1.07,0.0444,0,Non-Flood
+1,2026-11-09,Pipeline,1409,Embakasi South,True,0.98,0.0447,0,Non-Flood
+1,2026-11-09,Embakasi,1423,Embakasi East,True,0.79,0.0452,0,Non-Flood
+1,2026-11-09,Roysambu,1394,Roysambu,True,0.26,0.0474,0,Non-Flood
+1,2026-11-09,Mlango Kubwa,1449,Mathare,True,0.24,0.0476,0,Non-Flood
+1,2026-11-09,California,1438,Kamukunji,True,0.4,0.0467,0,Non-Flood
+1,2026-11-09,Eastleigh North,1435,Kamukunji,False,1.02,0.0424,0,Non-Flood
+1,2026-11-09,Eastleigh South,1436,Kamukunji,True,0.23,0.0476,0,Non-Flood
+1,2026-11-09,Maringo/Hamza,1431,Makadara,True,1.07,0.0444,0,Non-Flood
+1,2026-11-09,Makongeni,1430,Makadara,False,0.8,0.043,0,Non-Flood
+1,2026-11-09,Mowlem,1428,Embakasi West,True,0.26,0.0475,0,Non-Flood
+1,2026-11-09,Kariobangi South,1429,Embakasi West,True,0.46,0.0464,0,Non-Flood
+1,2026-11-09,Airbase,1437,Kamukunji,True,0.98,0.0447,0,Non-Flood
+1,2026-11-09,Matopeni,1420,Embakasi Central,True,0.51,0.0462,0,Non-Flood
+1,2026-11-09,Kayole Central,1417,Embakasi Central,True,0.18,0.048,0,Non-Flood
+1,2026-11-09,Kariobangi North,1411,Embakasi North,True,0.46,0.0464,0,Non-Flood
+1,2026-11-09,Huruma,1447,Mathare,True,0.41,0.0466,0,Non-Flood
+1,2026-11-09,Ngei,1448,Mathare,True,0.22,0.0477,0,Non-Flood
+1,2026-11-09,Hospital,1445,Mathare,True,0.16,0.0481,0,Non-Flood
+1,2026-11-09,Mabatini,1446,Mathare,True,0.05,0.0484,0,Non-Flood
+1,2026-11-09,Kiamaiko,1450,Mathare,True,0.53,0.0461,0,Non-Flood
+1,2026-11-09,Kawangware,1372,Dagoretti North,True,0.8,0.0451,0,Non-Flood
+1,2026-11-09,Mathare North,1403,Ruaraka,True,0.28,0.0474,0,Non-Flood
+1,2026-11-09,Lucky Summer,1404,Ruaraka,True,0.35,0.0469,0,Non-Flood
+1,2026-11-09,Pumwani,1434,Kamukunji,True,0.15,0.0482,0,Non-Flood
+1,2026-11-09,Nairobi Central,1439,Starehe,False,0.64,0.0435,0,Non-Flood
+1,2026-11-09,Pangani,1442,Starehe,False,0.92,0.0427,0,Non-Flood
+2,2026-11-10,Umoja II,1427,Embakasi West,False,1.21,0.0755,0,Non-Flood
+2,2026-11-10,Nairobi West,1382,Langata,True,0.87,0.0808,0,Non-Flood
+2,2026-11-10,Kwa Njenga,1407,Embakasi South,False,1.61,0.0744,0,Non-Flood
+2,2026-11-10,Kayole North,1416,Embakasi Central,True,0.23,0.0857,0,Non-Flood
+2,2026-11-10,Parklands/Highridge,1367,Westlands,True,0.12,0.0869,0,Non-Flood
+2,2026-11-10,Kileleshwa,1374,Dagoretti North,True,0.31,0.0847,0,Non-Flood
+2,2026-11-10,Komarock,1419,Embakasi Central,True,0.78,0.0813,0,Non-Flood
+2,2026-11-10,Korogocho,1405,Ruaraka,True,0.14,0.0867,0,Non-Flood
+2,2026-11-10,Githurai,1391,Roysambu,True,0.06,0.0869,0,Non-Flood
+2,2026-11-10,Kangemi,1369,Westlands,True,0.38,0.0841,0,Non-Flood
+2,2026-11-10,Nyayo Highrise,1385,Langata,True,0.06,0.0869,0,Non-Flood
+2,2026-11-10,Dandora Area Iii,1414,Embakasi North,True,0.37,0.0841,0,Non-Flood
+2,2026-11-10,Lower Savannah,1422,Embakasi East,True,0.45,0.0835,0,Non-Flood
+2,2026-11-10,Kahawa,1395,Roysambu,True,0.25,0.0853,0,Non-Flood
+2,2026-11-10,Kayole South,1418,Embakasi Central,True,0.41,0.0838,0,Non-Flood
+2,2026-11-10,Mountain View,1370,Westlands,True,0.46,0.0834,0,Non-Flood
+2,2026-11-10,Kilimani,1371,Dagoretti North,True,0.17,0.0864,0,Non-Flood
+2,2026-11-10,Lindi,1387,Kibra,True,0.17,0.0864,0,Non-Flood
+2,2026-11-10,Dandora Area Ii,1413,Embakasi North,True,0.47,0.0834,0,Non-Flood
+2,2026-11-10,Riruta,1378,Dagoretti South,True,0.32,0.0847,0,Non-Flood
+2,2026-11-10,Ngando,1377,Dagoretti South,True,0.3,0.0849,0,Non-Flood
+2,2026-11-10,Dandora Area I,1412,Embakasi North,True,0.24,0.0855,0,Non-Flood
+2,2026-11-10,Laini Saba,1386,Kibra,True,0.28,0.085,0,Non-Flood
+2,2026-11-10,Ruai,1400,Kasarani,True,3.63,0.0752,0,Non-Flood
+2,2026-11-10,Woodley/Kenyatta Golf,1389,Kibra,True,0.36,0.0843,0,Non-Flood
+2,2026-11-10,Dandora Area Iv,1415,Embakasi North,True,0.39,0.084,0,Non-Flood
+2,2026-11-10,Kasarani,1398,Kasarani,True,0.29,0.085,0,Non-Flood
+2,2026-11-10,Karura,1368,Westlands,True,0.8,0.0811,0,Non-Flood
+2,2026-11-10,Utalii,1402,Ruaraka,True,0.43,0.0836,0,Non-Flood
+2,2026-11-10,Gatina,1373,Dagoretti North,True,0.58,0.0825,0,Non-Flood
+2,2026-11-10,Sarangombe,1390,Kibra,True,0.01,0.0869,0,Non-Flood
+2,2026-11-10,Makina,1388,Kibra,True,0.37,0.0842,0,Non-Flood
+2,2026-11-10,Ziwani/Kariokor,1441,Starehe,True,0.43,0.0836,0,Non-Flood
+2,2026-11-10,Landimawe,1443,Starehe,True,0.33,0.0846,0,Non-Flood
+2,2026-11-10,Uthiru/Ruthimitu,1379,Dagoretti South,True,0.08,0.0869,0,Non-Flood
+2,2026-11-10,Viwandani,1433,Makadara,True,0.78,0.0813,0,Non-Flood
+2,2026-11-10,Mutuini,1376,Dagoretti South,True,0.47,0.0834,0,Non-Flood
+2,2026-11-10,Mugumo-Ini,1383,Langata,True,0.24,0.0855,0,Non-Flood
+2,2026-11-10,Waithaka,1380,Dagoretti South,True,0.16,0.0864,0,Non-Flood
+2,2026-11-10,Babadogo,1401,Ruaraka,True,0.41,0.0838,0,Non-Flood
+2,2026-11-10,Kitisuru,1366,Westlands,True,0.75,0.0814,0,Non-Flood
+2,2026-11-10,Harambee,1432,Makadara,False,1.01,0.0763,0,Non-Flood
+2,2026-11-10,Mihango,1425,Embakasi East,True,0.69,0.0817,0,Non-Flood
+2,2026-11-10,Njiru,1399,Kasarani,True,0.28,0.085,0,Non-Flood
+2,2026-11-10,Umoja I,1426,Embakasi West,True,0.55,0.0827,0,Non-Flood
+2,2026-11-10,Kabiro,1375,Dagoretti North,True,0.34,0.0844,0,Non-Flood
+2,2026-11-10,Karen,1381,Langata,True,1.97,0.0773,0,Non-Flood
+2,2026-11-10,Ngara,1440,Starehe,True,0.53,0.0829,0,Non-Flood
+2,2026-11-10,Zimmerman,1393,Roysambu,True,0.11,0.0869,0,Non-Flood
+2,2026-11-10,Kahawa West,1392,Roysambu,False,1.31,0.0752,0,Non-Flood
+2,2026-11-10,Claycity,1396,Kasarani,True,0.32,0.0847,0,Non-Flood
+2,2026-11-10,Mwiki,1397,Kasarani,True,0.76,0.0813,0,Non-Flood
+2,2026-11-10,Nairobi South,1444,Starehe,True,0.51,0.083,0,Non-Flood
+2,2026-11-10,Imara Daima,1406,Embakasi South,False,0.56,0.0787,0,Non-Flood
+2,2026-11-10,Utawala,1424,Embakasi East,True,0.93,0.0805,0,Non-Flood
+2,2026-11-10,Upper Savannah,1421,Embakasi East,True,0.63,0.0822,0,Non-Flood
+2,2026-11-10,South-C,1384,Langata,False,0.5,0.0791,0,Non-Flood
+2,2026-11-10,Kwa Reuben,1408,Embakasi South,True,0.86,0.0808,0,Non-Flood
+2,2026-11-10,Kware,1410,Embakasi South,True,1.07,0.0798,0,Non-Flood
+2,2026-11-10,Pipeline,1409,Embakasi South,True,0.98,0.0803,0,Non-Flood
+2,2026-11-10,Embakasi,1423,Embakasi East,True,0.79,0.0812,0,Non-Flood
+2,2026-11-10,Roysambu,1394,Roysambu,True,0.26,0.0853,0,Non-Flood
+2,2026-11-10,Mlango Kubwa,1449,Mathare,True,0.24,0.0855,0,Non-Flood
+2,2026-11-10,California,1438,Kamukunji,True,0.4,0.0839,0,Non-Flood
+2,2026-11-10,Eastleigh North,1435,Kamukunji,False,1.02,0.0763,0,Non-Flood
+2,2026-11-10,Eastleigh South,1436,Kamukunji,True,0.23,0.0857,0,Non-Flood
+2,2026-11-10,Maringo/Hamza,1431,Makadara,True,1.07,0.0799,0,Non-Flood
+2,2026-11-10,Makongeni,1430,Makadara,False,0.8,0.0773,0,Non-Flood
+2,2026-11-10,Mowlem,1428,Embakasi West,True,0.26,0.0853,0,Non-Flood
+2,2026-11-10,Kariobangi South,1429,Embakasi West,True,0.46,0.0834,0,Non-Flood
+2,2026-11-10,Airbase,1437,Kamukunji,True,0.98,0.0803,0,Non-Flood
+2,2026-11-10,Matopeni,1420,Embakasi Central,True,0.51,0.083,0,Non-Flood
+2,2026-11-10,Kayole Central,1417,Embakasi Central,True,0.18,0.0863,0,Non-Flood
+2,2026-11-10,Kariobangi North,1411,Embakasi North,True,0.46,0.0835,0,Non-Flood
+2,2026-11-10,Huruma,1447,Mathare,True,0.41,0.0838,0,Non-Flood
+2,2026-11-10,Ngei,1448,Mathare,True,0.22,0.0858,0,Non-Flood
+2,2026-11-10,Hospital,1445,Mathare,True,0.16,0.0865,0,Non-Flood
+2,2026-11-10,Mabatini,1446,Mathare,True,0.05,0.0869,0,Non-Flood
+2,2026-11-10,Kiamaiko,1450,Mathare,True,0.53,0.0829,0,Non-Flood
+2,2026-11-10,Kawangware,1372,Dagoretti North,True,0.8,0.0811,0,Non-Flood
+2,2026-11-10,Mathare North,1403,Ruaraka,True,0.28,0.0851,0,Non-Flood
+2,2026-11-10,Lucky Summer,1404,Ruaraka,True,0.35,0.0844,0,Non-Flood
+2,2026-11-10,Pumwani,1434,Kamukunji,True,0.15,0.0866,0,Non-Flood
+2,2026-11-10,Nairobi Central,1439,Starehe,False,0.64,0.0782,0,Non-Flood
+2,2026-11-10,Pangani,1442,Starehe,False,0.92,0.0767,0,Non-Flood
+3,2026-11-11,Umoja II,1427,Embakasi West,False,1.21,0.042,0,Non-Flood
+3,2026-11-11,Nairobi West,1382,Langata,True,0.87,0.045,0,Non-Flood
+3,2026-11-11,Kwa Njenga,1407,Embakasi South,False,1.61,0.0414,0,Non-Flood
+3,2026-11-11,Kayole North,1416,Embakasi Central,True,0.23,0.0476,0,Non-Flood
+3,2026-11-11,Parklands/Highridge,1367,Westlands,True,0.12,0.0484,0,Non-Flood
+3,2026-11-11,Kileleshwa,1374,Dagoretti North,True,0.31,0.0471,0,Non-Flood
+3,2026-11-11,Komarock,1419,Embakasi Central,True,0.78,0.0452,0,Non-Flood
+3,2026-11-11,Korogocho,1405,Ruaraka,True,0.14,0.0482,0,Non-Flood
+3,2026-11-11,Githurai,1391,Roysambu,True,0.06,0.0484,0,Non-Flood
+3,2026-11-11,Kangemi,1369,Westlands,True,0.38,0.0468,0,Non-Flood
+3,2026-11-11,Nyayo Highrise,1385,Langata,True,0.06,0.0484,0,Non-Flood
+3,2026-11-11,Dandora Area Iii,1414,Embakasi North,True,0.37,0.0468,0,Non-Flood
+3,2026-11-11,Lower Savannah,1422,Embakasi East,True,0.45,0.0464,0,Non-Flood
+3,2026-11-11,Kahawa,1395,Roysambu,True,0.25,0.0475,0,Non-Flood
+3,2026-11-11,Kayole South,1418,Embakasi Central,True,0.41,0.0466,0,Non-Flood
+3,2026-11-11,Mountain View,1370,Westlands,True,0.46,0.0464,0,Non-Flood
+3,2026-11-11,Kilimani,1371,Dagoretti North,True,0.17,0.0481,0,Non-Flood
+3,2026-11-11,Lindi,1387,Kibra,True,0.17,0.0481,0,Non-Flood
+3,2026-11-11,Dandora Area Ii,1413,Embakasi North,True,0.47,0.0464,0,Non-Flood
+3,2026-11-11,Riruta,1378,Dagoretti South,True,0.32,0.0471,0,Non-Flood
+3,2026-11-11,Ngando,1377,Dagoretti South,True,0.3,0.0472,0,Non-Flood
+3,2026-11-11,Dandora Area I,1412,Embakasi North,True,0.24,0.0476,0,Non-Flood
+3,2026-11-11,Laini Saba,1386,Kibra,True,0.28,0.0473,0,Non-Flood
+3,2026-11-11,Ruai,1400,Kasarani,True,3.63,0.0418,0,Non-Flood
+3,2026-11-11,Woodley/Kenyatta Golf,1389,Kibra,True,0.36,0.0469,0,Non-Flood
+3,2026-11-11,Dandora Area Iv,1415,Embakasi North,True,0.39,0.0467,0,Non-Flood
+3,2026-11-11,Kasarani,1398,Kasarani,True,0.29,0.0473,0,Non-Flood
+3,2026-11-11,Karura,1368,Westlands,True,0.8,0.0451,0,Non-Flood
+3,2026-11-11,Utalii,1402,Ruaraka,True,0.43,0.0465,0,Non-Flood
+3,2026-11-11,Gatina,1373,Dagoretti North,True,0.58,0.0459,0,Non-Flood
+3,2026-11-11,Sarangombe,1390,Kibra,True,0.01,0.0484,0,Non-Flood
+3,2026-11-11,Makina,1388,Kibra,True,0.37,0.0468,0,Non-Flood
+3,2026-11-11,Ziwani/Kariokor,1441,Starehe,True,0.43,0.0465,0,Non-Flood
+3,2026-11-11,Landimawe,1443,Starehe,True,0.33,0.0471,0,Non-Flood
+3,2026-11-11,Uthiru/Ruthimitu,1379,Dagoretti South,True,0.08,0.0484,0,Non-Flood
+3,2026-11-11,Viwandani,1433,Makadara,True,0.78,0.0452,0,Non-Flood
+3,2026-11-11,Mutuini,1376,Dagoretti South,True,0.47,0.0464,0,Non-Flood
+3,2026-11-11,Mugumo-Ini,1383,Langata,True,0.24,0.0476,0,Non-Flood
+3,2026-11-11,Waithaka,1380,Dagoretti South,True,0.16,0.0481,0,Non-Flood
+3,2026-11-11,Babadogo,1401,Ruaraka,True,0.41,0.0466,0,Non-Flood
+3,2026-11-11,Kitisuru,1366,Westlands,True,0.75,0.0453,0,Non-Flood
+3,2026-11-11,Harambee,1432,Makadara,False,1.01,0.0424,0,Non-Flood
+3,2026-11-11,Mihango,1425,Embakasi East,True,0.69,0.0455,0,Non-Flood
+3,2026-11-11,Njiru,1399,Kasarani,True,0.28,0.0473,0,Non-Flood
+3,2026-11-11,Umoja I,1426,Embakasi West,True,0.55,0.046,0,Non-Flood
+3,2026-11-11,Kabiro,1375,Dagoretti North,True,0.34,0.047,0,Non-Flood
+3,2026-11-11,Karen,1381,Langata,True,1.97,0.043,0,Non-Flood
+3,2026-11-11,Ngara,1440,Starehe,True,0.53,0.0461,0,Non-Flood
+3,2026-11-11,Zimmerman,1393,Roysambu,True,0.11,0.0484,0,Non-Flood
+3,2026-11-11,Kahawa West,1392,Roysambu,False,1.31,0.0418,0,Non-Flood
+3,2026-11-11,Claycity,1396,Kasarani,True,0.32,0.0471,0,Non-Flood
+3,2026-11-11,Mwiki,1397,Kasarani,True,0.76,0.0452,0,Non-Flood
+3,2026-11-11,Nairobi South,1444,Starehe,True,0.51,0.0462,0,Non-Flood
+3,2026-11-11,Imara Daima,1406,Embakasi South,False,0.56,0.0438,0,Non-Flood
+3,2026-11-11,Utawala,1424,Embakasi East,True,0.93,0.0448,0,Non-Flood
+3,2026-11-11,Upper Savannah,1421,Embakasi East,True,0.63,0.0457,0,Non-Flood
+3,2026-11-11,South-C,1384,Langata,False,0.5,0.044,0,Non-Flood
+3,2026-11-11,Kwa Reuben,1408,Embakasi South,True,0.86,0.045,0,Non-Flood
+3,2026-11-11,Kware,1410,Embakasi South,True,1.07,0.0444,0,Non-Flood
+3,2026-11-11,Pipeline,1409,Embakasi South,True,0.98,0.0447,0,Non-Flood
+3,2026-11-11,Embakasi,1423,Embakasi East,True,0.79,0.0452,0,Non-Flood
+3,2026-11-11,Roysambu,1394,Roysambu,True,0.26,0.0474,0,Non-Flood
+3,2026-11-11,Mlango Kubwa,1449,Mathare,True,0.24,0.0476,0,Non-Flood
+3,2026-11-11,California,1438,Kamukunji,True,0.4,0.0467,0,Non-Flood
+3,2026-11-11,Eastleigh North,1435,Kamukunji,False,1.02,0.0424,0,Non-Flood
+3,2026-11-11,Eastleigh South,1436,Kamukunji,True,0.23,0.0476,0,Non-Flood
+3,2026-11-11,Maringo/Hamza,1431,Makadara,True,1.07,0.0444,0,Non-Flood
+3,2026-11-11,Makongeni,1430,Makadara,False,0.8,0.043,0,Non-Flood
+3,2026-11-11,Mowlem,1428,Embakasi West,True,0.26,0.0475,0,Non-Flood
+3,2026-11-11,Kariobangi South,1429,Embakasi West,True,0.46,0.0464,0,Non-Flood
+3,2026-11-11,Airbase,1437,Kamukunji,True,0.98,0.0447,0,Non-Flood
+3,2026-11-11,Matopeni,1420,Embakasi Central,True,0.51,0.0462,0,Non-Flood
+3,2026-11-11,Kayole Central,1417,Embakasi Central,True,0.18,0.048,0,Non-Flood
+3,2026-11-11,Kariobangi North,1411,Embakasi North,True,0.46,0.0464,0,Non-Flood
+3,2026-11-11,Huruma,1447,Mathare,True,0.41,0.0466,0,Non-Flood
+3,2026-11-11,Ngei,1448,Mathare,True,0.22,0.0477,0,Non-Flood
+3,2026-11-11,Hospital,1445,Mathare,True,0.16,0.0481,0,Non-Flood
+3,2026-11-11,Mabatini,1446,Mathare,True,0.05,0.0484,0,Non-Flood
+3,2026-11-11,Kiamaiko,1450,Mathare,True,0.53,0.0461,0,Non-Flood
+3,2026-11-11,Kawangware,1372,Dagoretti North,True,0.8,0.0451,0,Non-Flood
+3,2026-11-11,Mathare North,1403,Ruaraka,True,0.28,0.0474,0,Non-Flood
+3,2026-11-11,Lucky Summer,1404,Ruaraka,True,0.35,0.0469,0,Non-Flood
+3,2026-11-11,Pumwani,1434,Kamukunji,True,0.15,0.0482,0,Non-Flood
+3,2026-11-11,Nairobi Central,1439,Starehe,False,0.64,0.0435,0,Non-Flood
+3,2026-11-11,Pangani,1442,Starehe,False,0.92,0.0427,0,Non-Flood
+4,2026-11-12,Umoja II,1427,Embakasi West,False,1.21,0.042,0,Non-Flood
+4,2026-11-12,Nairobi West,1382,Langata,True,0.87,0.045,0,Non-Flood
+4,2026-11-12,Kwa Njenga,1407,Embakasi South,False,1.61,0.0414,0,Non-Flood
+4,2026-11-12,Kayole North,1416,Embakasi Central,True,0.23,0.0476,0,Non-Flood
+4,2026-11-12,Parklands/Highridge,1367,Westlands,True,0.12,0.0484,0,Non-Flood
+4,2026-11-12,Kileleshwa,1374,Dagoretti North,True,0.31,0.0471,0,Non-Flood
+4,2026-11-12,Komarock,1419,Embakasi Central,True,0.78,0.0452,0,Non-Flood
+4,2026-11-12,Korogocho,1405,Ruaraka,True,0.14,0.0482,0,Non-Flood
+4,2026-11-12,Githurai,1391,Roysambu,True,0.06,0.0484,0,Non-Flood
+4,2026-11-12,Kangemi,1369,Westlands,True,0.38,0.0468,0,Non-Flood
+4,2026-11-12,Nyayo Highrise,1385,Langata,True,0.06,0.0484,0,Non-Flood
+4,2026-11-12,Dandora Area Iii,1414,Embakasi North,True,0.37,0.0468,0,Non-Flood
+4,2026-11-12,Lower Savannah,1422,Embakasi East,True,0.45,0.0464,0,Non-Flood
+4,2026-11-12,Kahawa,1395,Roysambu,True,0.25,0.0475,0,Non-Flood
+4,2026-11-12,Kayole South,1418,Embakasi Central,True,0.41,0.0466,0,Non-Flood
+4,2026-11-12,Mountain View,1370,Westlands,True,0.46,0.0464,0,Non-Flood
+4,2026-11-12,Kilimani,1371,Dagoretti North,True,0.17,0.0481,0,Non-Flood
+4,2026-11-12,Lindi,1387,Kibra,True,0.17,0.0481,0,Non-Flood
+4,2026-11-12,Dandora Area Ii,1413,Embakasi North,True,0.47,0.0464,0,Non-Flood
+4,2026-11-12,Riruta,1378,Dagoretti South,True,0.32,0.0471,0,Non-Flood
+4,2026-11-12,Ngando,1377,Dagoretti South,True,0.3,0.0472,0,Non-Flood
+4,2026-11-12,Dandora Area I,1412,Embakasi North,True,0.24,0.0476,0,Non-Flood
+4,2026-11-12,Laini Saba,1386,Kibra,True,0.28,0.0473,0,Non-Flood
+4,2026-11-12,Ruai,1400,Kasarani,True,3.63,0.0418,0,Non-Flood
+4,2026-11-12,Woodley/Kenyatta Golf,1389,Kibra,True,0.36,0.0469,0,Non-Flood
+4,2026-11-12,Dandora Area Iv,1415,Embakasi North,True,0.39,0.0467,0,Non-Flood
+4,2026-11-12,Kasarani,1398,Kasarani,True,0.29,0.0473,0,Non-Flood
+4,2026-11-12,Karura,1368,Westlands,True,0.8,0.0451,0,Non-Flood
+4,2026-11-12,Utalii,1402,Ruaraka,True,0.43,0.0465,0,Non-Flood
+4,2026-11-12,Gatina,1373,Dagoretti North,True,0.58,0.0459,0,Non-Flood
+4,2026-11-12,Sarangombe,1390,Kibra,True,0.01,0.0484,0,Non-Flood
+4,2026-11-12,Makina,1388,Kibra,True,0.37,0.0468,0,Non-Flood
+4,2026-11-12,Ziwani/Kariokor,1441,Starehe,True,0.43,0.0465,0,Non-Flood
+4,2026-11-12,Landimawe,1443,Starehe,True,0.33,0.0471,0,Non-Flood
+4,2026-11-12,Uthiru/Ruthimitu,1379,Dagoretti South,True,0.08,0.0484,0,Non-Flood
+4,2026-11-12,Viwandani,1433,Makadara,True,0.78,0.0452,0,Non-Flood
+4,2026-11-12,Mutuini,1376,Dagoretti South,True,0.47,0.0464,0,Non-Flood
+4,2026-11-12,Mugumo-Ini,1383,Langata,True,0.24,0.0476,0,Non-Flood
+4,2026-11-12,Waithaka,1380,Dagoretti South,True,0.16,0.0481,0,Non-Flood
+4,2026-11-12,Babadogo,1401,Ruaraka,True,0.41,0.0466,0,Non-Flood
+4,2026-11-12,Kitisuru,1366,Westlands,True,0.75,0.0453,0,Non-Flood
+4,2026-11-12,Harambee,1432,Makadara,False,1.01,0.0424,0,Non-Flood
+4,2026-11-12,Mihango,1425,Embakasi East,True,0.69,0.0455,0,Non-Flood
+4,2026-11-12,Njiru,1399,Kasarani,True,0.28,0.0473,0,Non-Flood
+4,2026-11-12,Umoja I,1426,Embakasi West,True,0.55,0.046,0,Non-Flood
+4,2026-11-12,Kabiro,1375,Dagoretti North,True,0.34,0.047,0,Non-Flood
+4,2026-11-12,Karen,1381,Langata,True,1.97,0.043,0,Non-Flood
+4,2026-11-12,Ngara,1440,Starehe,True,0.53,0.0461,0,Non-Flood
+4,2026-11-12,Zimmerman,1393,Roysambu,True,0.11,0.0484,0,Non-Flood
+4,2026-11-12,Kahawa West,1392,Roysambu,False,1.31,0.0418,0,Non-Flood
+4,2026-11-12,Claycity,1396,Kasarani,True,0.32,0.0471,0,Non-Flood
+4,2026-11-12,Mwiki,1397,Kasarani,True,0.76,0.0452,0,Non-Flood
+4,2026-11-12,Nairobi South,1444,Starehe,True,0.51,0.0462,0,Non-Flood
+4,2026-11-12,Imara Daima,1406,Embakasi South,False,0.56,0.0438,0,Non-Flood
+4,2026-11-12,Utawala,1424,Embakasi East,True,0.93,0.0448,0,Non-Flood
+4,2026-11-12,Upper Savannah,1421,Embakasi East,True,0.63,0.0457,0,Non-Flood
+4,2026-11-12,South-C,1384,Langata,False,0.5,0.044,0,Non-Flood
+4,2026-11-12,Kwa Reuben,1408,Embakasi South,True,0.86,0.045,0,Non-Flood
+4,2026-11-12,Kware,1410,Embakasi South,True,1.07,0.0444,0,Non-Flood
+4,2026-11-12,Pipeline,1409,Embakasi South,True,0.98,0.0447,0,Non-Flood
+4,2026-11-12,Embakasi,1423,Embakasi East,True,0.79,0.0452,0,Non-Flood
+4,2026-11-12,Roysambu,1394,Roysambu,True,0.26,0.0474,0,Non-Flood
+4,2026-11-12,Mlango Kubwa,1449,Mathare,True,0.24,0.0476,0,Non-Flood
+4,2026-11-12,California,1438,Kamukunji,True,0.4,0.0467,0,Non-Flood
+4,2026-11-12,Eastleigh North,1435,Kamukunji,False,1.02,0.0424,0,Non-Flood
+4,2026-11-12,Eastleigh South,1436,Kamukunji,True,0.23,0.0476,0,Non-Flood
+4,2026-11-12,Maringo/Hamza,1431,Makadara,True,1.07,0.0444,0,Non-Flood
+4,2026-11-12,Makongeni,1430,Makadara,False,0.8,0.043,0,Non-Flood
+4,2026-11-12,Mowlem,1428,Embakasi West,True,0.26,0.0475,0,Non-Flood
+4,2026-11-12,Kariobangi South,1429,Embakasi West,True,0.46,0.0464,0,Non-Flood
+4,2026-11-12,Airbase,1437,Kamukunji,True,0.98,0.0447,0,Non-Flood
+4,2026-11-12,Matopeni,1420,Embakasi Central,True,0.51,0.0462,0,Non-Flood
+4,2026-11-12,Kayole Central,1417,Embakasi Central,True,0.18,0.048,0,Non-Flood
+4,2026-11-12,Kariobangi North,1411,Embakasi North,True,0.46,0.0464,0,Non-Flood
+4,2026-11-12,Huruma,1447,Mathare,True,0.41,0.0466,0,Non-Flood
+4,2026-11-12,Ngei,1448,Mathare,True,0.22,0.0477,0,Non-Flood
+4,2026-11-12,Hospital,1445,Mathare,True,0.16,0.0481,0,Non-Flood
+4,2026-11-12,Mabatini,1446,Mathare,True,0.05,0.0484,0,Non-Flood
+4,2026-11-12,Kiamaiko,1450,Mathare,True,0.53,0.0461,0,Non-Flood
+4,2026-11-12,Kawangware,1372,Dagoretti North,True,0.8,0.0451,0,Non-Flood
+4,2026-11-12,Mathare North,1403,Ruaraka,True,0.28,0.0474,0,Non-Flood
+4,2026-11-12,Lucky Summer,1404,Ruaraka,True,0.35,0.0469,0,Non-Flood
+4,2026-11-12,Pumwani,1434,Kamukunji,True,0.15,0.0482,0,Non-Flood
+4,2026-11-12,Nairobi Central,1439,Starehe,False,0.64,0.0435,0,Non-Flood
+4,2026-11-12,Pangani,1442,Starehe,False,0.92,0.0427,0,Non-Flood
+5,2026-11-13,Umoja II,1427,Embakasi West,False,1.21,0.042,0,Non-Flood
+5,2026-11-13,Nairobi West,1382,Langata,True,0.87,0.045,0,Non-Flood
+5,2026-11-13,Kwa Njenga,1407,Embakasi South,False,1.61,0.0414,0,Non-Flood
+5,2026-11-13,Kayole North,1416,Embakasi Central,True,0.23,0.0476,0,Non-Flood
+5,2026-11-13,Parklands/Highridge,1367,Westlands,True,0.12,0.0484,0,Non-Flood
+5,2026-11-13,Kileleshwa,1374,Dagoretti North,True,0.31,0.0471,0,Non-Flood
+5,2026-11-13,Komarock,1419,Embakasi Central,True,0.78,0.0452,0,Non-Flood
+5,2026-11-13,Korogocho,1405,Ruaraka,True,0.14,0.0482,0,Non-Flood
+5,2026-11-13,Githurai,1391,Roysambu,True,0.06,0.0484,0,Non-Flood
+5,2026-11-13,Kangemi,1369,Westlands,True,0.38,0.0468,0,Non-Flood
+5,2026-11-13,Nyayo Highrise,1385,Langata,True,0.06,0.0484,0,Non-Flood
+5,2026-11-13,Dandora Area Iii,1414,Embakasi North,True,0.37,0.0468,0,Non-Flood
+5,2026-11-13,Lower Savannah,1422,Embakasi East,True,0.45,0.0464,0,Non-Flood
+5,2026-11-13,Kahawa,1395,Roysambu,True,0.25,0.0475,0,Non-Flood
+5,2026-11-13,Kayole South,1418,Embakasi Central,True,0.41,0.0466,0,Non-Flood
+5,2026-11-13,Mountain View,1370,Westlands,True,0.46,0.0464,0,Non-Flood
+5,2026-11-13,Kilimani,1371,Dagoretti North,True,0.17,0.0481,0,Non-Flood
+5,2026-11-13,Lindi,1387,Kibra,True,0.17,0.0481,0,Non-Flood
+5,2026-11-13,Dandora Area Ii,1413,Embakasi North,True,0.47,0.0464,0,Non-Flood
+5,2026-11-13,Riruta,1378,Dagoretti South,True,0.32,0.0471,0,Non-Flood
+5,2026-11-13,Ngando,1377,Dagoretti South,True,0.3,0.0472,0,Non-Flood
+5,2026-11-13,Dandora Area I,1412,Embakasi North,True,0.24,0.0476,0,Non-Flood
+5,2026-11-13,Laini Saba,1386,Kibra,True,0.28,0.0473,0,Non-Flood
+5,2026-11-13,Ruai,1400,Kasarani,True,3.63,0.0418,0,Non-Flood
+5,2026-11-13,Woodley/Kenyatta Golf,1389,Kibra,True,0.36,0.0469,0,Non-Flood
+5,2026-11-13,Dandora Area Iv,1415,Embakasi North,True,0.39,0.0467,0,Non-Flood
+5,2026-11-13,Kasarani,1398,Kasarani,True,0.29,0.0473,0,Non-Flood
+5,2026-11-13,Karura,1368,Westlands,True,0.8,0.0451,0,Non-Flood
+5,2026-11-13,Utalii,1402,Ruaraka,True,0.43,0.0465,0,Non-Flood
+5,2026-11-13,Gatina,1373,Dagoretti North,True,0.58,0.0459,0,Non-Flood
+5,2026-11-13,Sarangombe,1390,Kibra,True,0.01,0.0484,0,Non-Flood
+5,2026-11-13,Makina,1388,Kibra,True,0.37,0.0468,0,Non-Flood
+5,2026-11-13,Ziwani/Kariokor,1441,Starehe,True,0.43,0.0465,0,Non-Flood
+5,2026-11-13,Landimawe,1443,Starehe,True,0.33,0.0471,0,Non-Flood
+5,2026-11-13,Uthiru/Ruthimitu,1379,Dagoretti South,True,0.08,0.0484,0,Non-Flood
+5,2026-11-13,Viwandani,1433,Makadara,True,0.78,0.0452,0,Non-Flood
+5,2026-11-13,Mutuini,1376,Dagoretti South,True,0.47,0.0464,0,Non-Flood
+5,2026-11-13,Mugumo-Ini,1383,Langata,True,0.24,0.0476,0,Non-Flood
+5,2026-11-13,Waithaka,1380,Dagoretti South,True,0.16,0.0481,0,Non-Flood
+5,2026-11-13,Babadogo,1401,Ruaraka,True,0.41,0.0466,0,Non-Flood
+5,2026-11-13,Kitisuru,1366,Westlands,True,0.75,0.0453,0,Non-Flood
+5,2026-11-13,Harambee,1432,Makadara,False,1.01,0.0424,0,Non-Flood
+5,2026-11-13,Mihango,1425,Embakasi East,True,0.69,0.0455,0,Non-Flood
+5,2026-11-13,Njiru,1399,Kasarani,True,0.28,0.0473,0,Non-Flood
+5,2026-11-13,Umoja I,1426,Embakasi West,True,0.55,0.046,0,Non-Flood
+5,2026-11-13,Kabiro,1375,Dagoretti North,True,0.34,0.047,0,Non-Flood
+5,2026-11-13,Karen,1381,Langata,True,1.97,0.043,0,Non-Flood
+5,2026-11-13,Ngara,1440,Starehe,True,0.53,0.0461,0,Non-Flood
+5,2026-11-13,Zimmerman,1393,Roysambu,True,0.11,0.0484,0,Non-Flood
+5,2026-11-13,Kahawa West,1392,Roysambu,False,1.31,0.0418,0,Non-Flood
+5,2026-11-13,Claycity,1396,Kasarani,True,0.32,0.0471,0,Non-Flood
+5,2026-11-13,Mwiki,1397,Kasarani,True,0.76,0.0452,0,Non-Flood
+5,2026-11-13,Nairobi South,1444,Starehe,True,0.51,0.0462,0,Non-Flood
+5,2026-11-13,Imara Daima,1406,Embakasi South,False,0.56,0.0438,0,Non-Flood
+5,2026-11-13,Utawala,1424,Embakasi East,True,0.93,0.0448,0,Non-Flood
+5,2026-11-13,Upper Savannah,1421,Embakasi East,True,0.63,0.0457,0,Non-Flood
+5,2026-11-13,South-C,1384,Langata,False,0.5,0.044,0,Non-Flood
+5,2026-11-13,Kwa Reuben,1408,Embakasi South,True,0.86,0.045,0,Non-Flood
+5,2026-11-13,Kware,1410,Embakasi South,True,1.07,0.0444,0,Non-Flood
+5,2026-11-13,Pipeline,1409,Embakasi South,True,0.98,0.0447,0,Non-Flood
+5,2026-11-13,Embakasi,1423,Embakasi East,True,0.79,0.0452,0,Non-Flood
+5,2026-11-13,Roysambu,1394,Roysambu,True,0.26,0.0474,0,Non-Flood
+5,2026-11-13,Mlango Kubwa,1449,Mathare,True,0.24,0.0476,0,Non-Flood
+5,2026-11-13,California,1438,Kamukunji,True,0.4,0.0467,0,Non-Flood
+5,2026-11-13,Eastleigh North,1435,Kamukunji,False,1.02,0.0424,0,Non-Flood
+5,2026-11-13,Eastleigh South,1436,Kamukunji,True,0.23,0.0476,0,Non-Flood
+5,2026-11-13,Maringo/Hamza,1431,Makadara,True,1.07,0.0444,0,Non-Flood
+5,2026-11-13,Makongeni,1430,Makadara,False,0.8,0.043,0,Non-Flood
+5,2026-11-13,Mowlem,1428,Embakasi West,True,0.26,0.0475,0,Non-Flood
+5,2026-11-13,Kariobangi South,1429,Embakasi West,True,0.46,0.0464,0,Non-Flood
+5,2026-11-13,Airbase,1437,Kamukunji,True,0.98,0.0447,0,Non-Flood
+5,2026-11-13,Matopeni,1420,Embakasi Central,True,0.51,0.0462,0,Non-Flood
+5,2026-11-13,Kayole Central,1417,Embakasi Central,True,0.18,0.048,0,Non-Flood
+5,2026-11-13,Kariobangi North,1411,Embakasi North,True,0.46,0.0464,0,Non-Flood
+5,2026-11-13,Huruma,1447,Mathare,True,0.41,0.0466,0,Non-Flood
+5,2026-11-13,Ngei,1448,Mathare,True,0.22,0.0477,0,Non-Flood
+5,2026-11-13,Hospital,1445,Mathare,True,0.16,0.0481,0,Non-Flood
+5,2026-11-13,Mabatini,1446,Mathare,True,0.05,0.0484,0,Non-Flood
+5,2026-11-13,Kiamaiko,1450,Mathare,True,0.53,0.0461,0,Non-Flood
+5,2026-11-13,Kawangware,1372,Dagoretti North,True,0.8,0.0451,0,Non-Flood
+5,2026-11-13,Mathare North,1403,Ruaraka,True,0.28,0.0474,0,Non-Flood
+5,2026-11-13,Lucky Summer,1404,Ruaraka,True,0.35,0.0469,0,Non-Flood
+5,2026-11-13,Pumwani,1434,Kamukunji,True,0.15,0.0482,0,Non-Flood
+5,2026-11-13,Nairobi Central,1439,Starehe,False,0.64,0.0435,0,Non-Flood
+5,2026-11-13,Pangani,1442,Starehe,False,0.92,0.0427,0,Non-Flood
+6,2026-11-14,Umoja II,1427,Embakasi West,False,1.21,0.0466,0,Non-Flood
+6,2026-11-14,Nairobi West,1382,Langata,True,0.87,0.0498,0,Non-Flood
+6,2026-11-14,Kwa Njenga,1407,Embakasi South,False,1.61,0.0459,0,Non-Flood
+6,2026-11-14,Kayole North,1416,Embakasi Central,True,0.23,0.0528,0,Non-Flood
+6,2026-11-14,Parklands/Highridge,1367,Westlands,True,0.12,0.0536,0,Non-Flood
+6,2026-11-14,Kileleshwa,1374,Dagoretti North,True,0.31,0.0522,0,Non-Flood
+6,2026-11-14,Komarock,1419,Embakasi Central,True,0.78,0.0501,0,Non-Flood
+6,2026-11-14,Korogocho,1405,Ruaraka,True,0.14,0.0535,0,Non-Flood
+6,2026-11-14,Githurai,1391,Roysambu,True,0.06,0.0536,0,Non-Flood
+6,2026-11-14,Kangemi,1369,Westlands,True,0.38,0.0519,0,Non-Flood
+6,2026-11-14,Nyayo Highrise,1385,Langata,True,0.06,0.0536,0,Non-Flood
+6,2026-11-14,Dandora Area Iii,1414,Embakasi North,True,0.37,0.0519,0,Non-Flood
+6,2026-11-14,Lower Savannah,1422,Embakasi East,True,0.45,0.0515,0,Non-Flood
+6,2026-11-14,Kahawa,1395,Roysambu,True,0.25,0.0526,0,Non-Flood
+6,2026-11-14,Kayole South,1418,Embakasi Central,True,0.41,0.0516,0,Non-Flood
+6,2026-11-14,Mountain View,1370,Westlands,True,0.46,0.0514,0,Non-Flood
+6,2026-11-14,Kilimani,1371,Dagoretti North,True,0.17,0.0533,0,Non-Flood
+6,2026-11-14,Lindi,1387,Kibra,True,0.17,0.0533,0,Non-Flood
+6,2026-11-14,Dandora Area Ii,1413,Embakasi North,True,0.47,0.0514,0,Non-Flood
+6,2026-11-14,Riruta,1378,Dagoretti South,True,0.32,0.0522,0,Non-Flood
+6,2026-11-14,Ngando,1377,Dagoretti South,True,0.3,0.0523,0,Non-Flood
+6,2026-11-14,Dandora Area I,1412,Embakasi North,True,0.24,0.0527,0,Non-Flood
+6,2026-11-14,Laini Saba,1386,Kibra,True,0.28,0.0524,0,Non-Flood
+6,2026-11-14,Ruai,1400,Kasarani,True,3.63,0.0464,0,Non-Flood
+6,2026-11-14,Woodley/Kenyatta Golf,1389,Kibra,True,0.36,0.052,0,Non-Flood
+6,2026-11-14,Dandora Area Iv,1415,Embakasi North,True,0.39,0.0518,0,Non-Flood
+6,2026-11-14,Kasarani,1398,Kasarani,True,0.29,0.0524,0,Non-Flood
+6,2026-11-14,Karura,1368,Westlands,True,0.8,0.05,0,Non-Flood
+6,2026-11-14,Utalii,1402,Ruaraka,True,0.43,0.0515,0,Non-Flood
+6,2026-11-14,Gatina,1373,Dagoretti North,True,0.58,0.0508,0,Non-Flood
+6,2026-11-14,Sarangombe,1390,Kibra,True,0.01,0.0536,0,Non-Flood
+6,2026-11-14,Makina,1388,Kibra,True,0.37,0.0519,0,Non-Flood
+6,2026-11-14,Ziwani/Kariokor,1441,Starehe,True,0.43,0.0515,0,Non-Flood
+6,2026-11-14,Landimawe,1443,Starehe,True,0.33,0.0522,0,Non-Flood
+6,2026-11-14,Uthiru/Ruthimitu,1379,Dagoretti South,True,0.08,0.0536,0,Non-Flood
+6,2026-11-14,Viwandani,1433,Makadara,True,0.78,0.0501,0,Non-Flood
+6,2026-11-14,Mutuini,1376,Dagoretti South,True,0.47,0.0514,0,Non-Flood
+6,2026-11-14,Mugumo-Ini,1383,Langata,True,0.24,0.0527,0,Non-Flood
+6,2026-11-14,Waithaka,1380,Dagoretti South,True,0.16,0.0533,0,Non-Flood
+6,2026-11-14,Babadogo,1401,Ruaraka,True,0.41,0.0517,0,Non-Flood
+6,2026-11-14,Kitisuru,1366,Westlands,True,0.75,0.0502,0,Non-Flood
+6,2026-11-14,Harambee,1432,Makadara,False,1.01,0.047,0,Non-Flood
+6,2026-11-14,Mihango,1425,Embakasi East,True,0.69,0.0504,0,Non-Flood
+6,2026-11-14,Njiru,1399,Kasarani,True,0.28,0.0524,0,Non-Flood
+6,2026-11-14,Umoja I,1426,Embakasi West,True,0.55,0.051,0,Non-Flood
+6,2026-11-14,Kabiro,1375,Dagoretti North,True,0.34,0.0521,0,Non-Flood
+6,2026-11-14,Karen,1381,Langata,True,1.97,0.0477,0,Non-Flood
+6,2026-11-14,Ngara,1440,Starehe,True,0.53,0.0511,0,Non-Flood
+6,2026-11-14,Zimmerman,1393,Roysambu,True,0.11,0.0536,0,Non-Flood
+6,2026-11-14,Kahawa West,1392,Roysambu,False,1.31,0.0464,0,Non-Flood
+6,2026-11-14,Claycity,1396,Kasarani,True,0.32,0.0522,0,Non-Flood
+6,2026-11-14,Mwiki,1397,Kasarani,True,0.76,0.0501,0,Non-Flood
+6,2026-11-14,Nairobi South,1444,Starehe,True,0.51,0.0512,0,Non-Flood
+6,2026-11-14,Imara Daima,1406,Embakasi South,False,0.56,0.0485,0,Non-Flood
+6,2026-11-14,Utawala,1424,Embakasi East,True,0.93,0.0496,0,Non-Flood
+6,2026-11-14,Upper Savannah,1421,Embakasi East,True,0.63,0.0507,0,Non-Flood
+6,2026-11-14,South-C,1384,Langata,False,0.5,0.0487,0,Non-Flood
+6,2026-11-14,Kwa Reuben,1408,Embakasi South,True,0.86,0.0498,0,Non-Flood
+6,2026-11-14,Kware,1410,Embakasi South,True,1.07,0.0492,0,Non-Flood
+6,2026-11-14,Pipeline,1409,Embakasi South,True,0.98,0.0495,0,Non-Flood
+6,2026-11-14,Embakasi,1423,Embakasi East,True,0.79,0.0501,0,Non-Flood
+6,2026-11-14,Roysambu,1394,Roysambu,True,0.26,0.0526,0,Non-Flood
+6,2026-11-14,Mlango Kubwa,1449,Mathare,True,0.24,0.0527,0,Non-Flood
+6,2026-11-14,California,1438,Kamukunji,True,0.4,0.0517,0,Non-Flood
+6,2026-11-14,Eastleigh North,1435,Kamukunji,False,1.02,0.047,0,Non-Flood
+6,2026-11-14,Eastleigh South,1436,Kamukunji,True,0.23,0.0528,0,Non-Flood
+6,2026-11-14,Maringo/Hamza,1431,Makadara,True,1.07,0.0493,0,Non-Flood
+6,2026-11-14,Makongeni,1430,Makadara,False,0.8,0.0476,0,Non-Flood
+6,2026-11-14,Mowlem,1428,Embakasi West,True,0.26,0.0526,0,Non-Flood
+6,2026-11-14,Kariobangi South,1429,Embakasi West,True,0.46,0.0514,0,Non-Flood
+6,2026-11-14,Airbase,1437,Kamukunji,True,0.98,0.0495,0,Non-Flood
+6,2026-11-14,Matopeni,1420,Embakasi Central,True,0.51,0.0512,0,Non-Flood
+6,2026-11-14,Kayole Central,1417,Embakasi Central,True,0.18,0.0532,0,Non-Flood
+6,2026-11-14,Kariobangi North,1411,Embakasi North,True,0.46,0.0515,0,Non-Flood
+6,2026-11-14,Huruma,1447,Mathare,True,0.41,0.0517,0,Non-Flood
+6,2026-11-14,Ngei,1448,Mathare,True,0.22,0.0529,0,Non-Flood
+6,2026-11-14,Hospital,1445,Mathare,True,0.16,0.0533,0,Non-Flood
+6,2026-11-14,Mabatini,1446,Mathare,True,0.05,0.0536,0,Non-Flood
+6,2026-11-14,Kiamaiko,1450,Mathare,True,0.53,0.0511,0,Non-Flood
+6,2026-11-14,Kawangware,1372,Dagoretti North,True,0.8,0.05,0,Non-Flood
+6,2026-11-14,Mathare North,1403,Ruaraka,True,0.28,0.0525,0,Non-Flood
+6,2026-11-14,Lucky Summer,1404,Ruaraka,True,0.35,0.052,0,Non-Flood
+6,2026-11-14,Pumwani,1434,Kamukunji,True,0.15,0.0534,0,Non-Flood
+6,2026-11-14,Nairobi Central,1439,Starehe,False,0.64,0.0482,0,Non-Flood
+6,2026-11-14,Pangani,1442,Starehe,False,0.92,0.0473,0,Non-Flood
